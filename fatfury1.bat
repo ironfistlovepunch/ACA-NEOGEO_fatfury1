@@ -29,5 +29,3 @@ del crom12,crom34
 
 REM compress
 powershell Compress-Archive 033*.* -Force -DestinationPath fatfury1.zip
-
-copy fatfury1.zip romcenter
